@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/its-cr7/LeetCode-V2/tree/master/0001-two-sum) |
+| [0011-container-with-most-water](https://github.com/its-cr7/LeetCode-V2/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/its-cr7/LeetCode-V2/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0033-search-in-rotated-sorted-array](https://github.com/its-cr7/LeetCode-V2/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/its-cr7/LeetCode-V2/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -157,6 +158,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/its-cr7/LeetCode-V2/tree/master/0011-container-with-most-water) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/its-cr7/LeetCode-V2/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0088-merge-sorted-array](https://github.com/its-cr7/LeetCode-V2/tree/master/0088-merge-sorted-array) |
 | [0151-reverse-words-in-a-string](https://github.com/its-cr7/LeetCode-V2/tree/master/0151-reverse-words-in-a-string) |
@@ -289,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/its-cr7/LeetCode-V2/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/its-cr7/LeetCode-V2/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/its-cr7/LeetCode-V2/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/its-cr7/LeetCode-V2/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
