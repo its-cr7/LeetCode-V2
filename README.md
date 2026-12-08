@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/its-cr7/LeetCode-V2/tree/master/0136-single-number) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/its-cr7/LeetCode-V2/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/its-cr7/LeetCode-V2/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/its-cr7/LeetCode-V2/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/its-cr7/LeetCode-V2/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/its-cr7/LeetCode-V2/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/its-cr7/LeetCode-V2/tree/master/0283-move-zeroes) |
@@ -101,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/its-cr7/LeetCode-V2/tree/master/0001-two-sum) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/its-cr7/LeetCode-V2/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0049-group-anagrams](https://github.com/its-cr7/LeetCode-V2/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/its-cr7/LeetCode-V2/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/its-cr7/LeetCode-V2/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/its-cr7/LeetCode-V2/tree/master/0242-valid-anagram) |
 | [0567-permutation-in-string](https://github.com/its-cr7/LeetCode-V2/tree/master/0567-permutation-in-string) |
@@ -157,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/its-cr7/LeetCode-V2/tree/master/0169-majority-element) |
 | [0920-uncommon-words-from-two-sentences](https://github.com/its-cr7/LeetCode-V2/tree/master/0920-uncommon-words-from-two-sentences) |
 | [1620-check-if-array-pairs-are-divisible-by-k](https://github.com/its-cr7/LeetCode-V2/tree/master/1620-check-if-array-pairs-are-divisible-by-k) |
 ## Two Pointers
@@ -181,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/its-cr7/LeetCode-V2/tree/master/0049-group-anagrams) |
 | [0088-merge-sorted-array](https://github.com/its-cr7/LeetCode-V2/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/its-cr7/LeetCode-V2/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/its-cr7/LeetCode-V2/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/its-cr7/LeetCode-V2/tree/master/0242-valid-anagram) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/its-cr7/LeetCode-V2/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
@@ -205,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/its-cr7/LeetCode-V2/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0169-majority-element](https://github.com/its-cr7/LeetCode-V2/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/its-cr7/LeetCode-V2/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/its-cr7/LeetCode-V2/tree/master/0191-number-of-1-bits) |
 ## Binary Search
@@ -362,4 +367,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1402-count-square-submatrices-with-all-ones](https://github.com/its-cr7/LeetCode-V2/tree/master/1402-count-square-submatrices-with-all-ones) |
 | [2343-count-unguarded-cells-in-the-grid](https://github.com/its-cr7/LeetCode-V2/tree/master/2343-count-unguarded-cells-in-the-grid) |
 | [2794-maximum-number-of-moves-in-a-grid](https://github.com/its-cr7/LeetCode-V2/tree/master/2794-maximum-number-of-moves-in-a-grid) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/its-cr7/LeetCode-V2/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
