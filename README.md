@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/its-cr7/LeetCode-V2/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/its-cr7/LeetCode-V2/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/its-cr7/LeetCode-V2/tree/master/0191-number-of-1-bits) |
+| [0268-missing-number](https://github.com/its-cr7/LeetCode-V2/tree/master/0268-missing-number) |
 | [1473-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/its-cr7/LeetCode-V2/tree/master/1473-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/its-cr7/LeetCode-V2/tree/master/2059-unique-length-3-palindromic-subsequences) |
 | [2170-count-number-of-maximum-bitwise-or-subsets](https://github.com/its-cr7/LeetCode-V2/tree/master/2170-count-number-of-maximum-bitwise-or-subsets) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/its-cr7/LeetCode-V2/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/its-cr7/LeetCode-V2/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/its-cr7/LeetCode-V2/tree/master/0189-rotate-array) |
+| [0268-missing-number](https://github.com/its-cr7/LeetCode-V2/tree/master/0268-missing-number) |
 | [0670-maximum-swap](https://github.com/its-cr7/LeetCode-V2/tree/master/0670-maximum-swap) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/its-cr7/LeetCode-V2/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1390-four-divisors](https://github.com/its-cr7/LeetCode-V2/tree/master/1390-four-divisors) |
@@ -63,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/its-cr7/LeetCode-V2/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/its-cr7/LeetCode-V2/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/its-cr7/LeetCode-V2/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/its-cr7/LeetCode-V2/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/its-cr7/LeetCode-V2/tree/master/0283-move-zeroes) |
 | [0540-single-element-in-a-sorted-array](https://github.com/its-cr7/LeetCode-V2/tree/master/0540-single-element-in-a-sorted-array) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/its-cr7/LeetCode-V2/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
@@ -112,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/its-cr7/LeetCode-V2/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/its-cr7/LeetCode-V2/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/its-cr7/LeetCode-V2/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/its-cr7/LeetCode-V2/tree/master/0268-missing-number) |
 | [0567-permutation-in-string](https://github.com/its-cr7/LeetCode-V2/tree/master/0567-permutation-in-string) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/its-cr7/LeetCode-V2/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0705-design-hashset](https://github.com/its-cr7/LeetCode-V2/tree/master/0705-design-hashset) |
@@ -199,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/its-cr7/LeetCode-V2/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/its-cr7/LeetCode-V2/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/its-cr7/LeetCode-V2/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/its-cr7/LeetCode-V2/tree/master/0268-missing-number) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/its-cr7/LeetCode-V2/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0977-squares-of-a-sorted-array](https://github.com/its-cr7/LeetCode-V2/tree/master/0977-squares-of-a-sorted-array) |
 | [1256-rank-transform-of-an-array](https://github.com/its-cr7/LeetCode-V2/tree/master/1256-rank-transform-of-an-array) |
@@ -233,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/its-cr7/LeetCode-V2/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/its-cr7/LeetCode-V2/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/its-cr7/LeetCode-V2/tree/master/0162-find-peak-element) |
+| [0268-missing-number](https://github.com/its-cr7/LeetCode-V2/tree/master/0268-missing-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/its-cr7/LeetCode-V2/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/its-cr7/LeetCode-V2/tree/master/0704-binary-search) |
 | [0729-my-calendar-i](https://github.com/its-cr7/LeetCode-V2/tree/master/0729-my-calendar-i) |
