@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0190-reverse-bits](https://github.com/its-cr7/LeetCode-V2/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/its-cr7/LeetCode-V2/tree/master/0191-number-of-1-bits) |
 | [0268-missing-number](https://github.com/its-cr7/LeetCode-V2/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/its-cr7/LeetCode-V2/tree/master/0342-power-of-four) |
 | [1473-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/its-cr7/LeetCode-V2/tree/master/1473-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/its-cr7/LeetCode-V2/tree/master/2059-unique-length-3-palindromic-subsequences) |
 | [2170-count-number-of-maximum-bitwise-or-subsets](https://github.com/its-cr7/LeetCode-V2/tree/master/2170-count-number-of-maximum-bitwise-or-subsets) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/its-cr7/LeetCode-V2/tree/master/0067-add-binary) |
 | [0189-rotate-array](https://github.com/its-cr7/LeetCode-V2/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/its-cr7/LeetCode-V2/tree/master/0268-missing-number) |
+| [0342-power-of-four](https://github.com/its-cr7/LeetCode-V2/tree/master/0342-power-of-four) |
 | [0670-maximum-swap](https://github.com/its-cr7/LeetCode-V2/tree/master/0670-maximum-swap) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/its-cr7/LeetCode-V2/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1390-four-divisors](https://github.com/its-cr7/LeetCode-V2/tree/master/1390-four-divisors) |
@@ -361,6 +363,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0342-power-of-four](https://github.com/its-cr7/LeetCode-V2/tree/master/0342-power-of-four) |
 | [1197-parsing-a-boolean-expression](https://github.com/its-cr7/LeetCode-V2/tree/master/1197-parsing-a-boolean-expression) |
 | [1667-find-kth-bit-in-nth-binary-string](https://github.com/its-cr7/LeetCode-V2/tree/master/1667-find-kth-bit-in-nth-binary-string) |
 ## Dynamic Programming
