@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/its-cr7/LeetCode-V2/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/its-cr7/LeetCode-V2/tree/master/0342-power-of-four) |
 | [0461-hamming-distance](https://github.com/its-cr7/LeetCode-V2/tree/master/0461-hamming-distance) |
+| [0868-binary-gap](https://github.com/its-cr7/LeetCode-V2/tree/master/0868-binary-gap) |
 | [1473-find-the-longest-substring-containing-vowels-in-even-counts](https://github.com/its-cr7/LeetCode-V2/tree/master/1473-find-the-longest-substring-containing-vowels-in-even-counts) |
 | [2059-unique-length-3-palindromic-subsequences](https://github.com/its-cr7/LeetCode-V2/tree/master/2059-unique-length-3-palindromic-subsequences) |
 | [2170-count-number-of-maximum-bitwise-or-subsets](https://github.com/its-cr7/LeetCode-V2/tree/master/2170-count-number-of-maximum-bitwise-or-subsets) |
